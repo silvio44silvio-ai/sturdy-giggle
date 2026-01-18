@@ -1,0 +1,13 @@
+{
+  "name": "BussulVa'a Elite",
+  "description": "Navegação tática e inteligência de performance para remadores de elite. Sistema protegido contra cópias não autorizadas.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ],
+  "security": {
+    "integrityCheck": true,
+    "domainLock": true
+  }
+}
